@@ -1,0 +1,11 @@
+# File requirements.txt
+# Berisi daftar library yang dibutuhkan untuk menjalankan program kamera
+
+# OpenCV - Library utama untuk bekerja dengan kamera dan gambar
+opencv-python==4.8.1.78
+
+# NumPy - Library untuk matematika (dibutuhkan oleh OpenCV)
+numpy==1.24.3
+
+# Catatan: Library datetime dan os sudah termasuk dalam Python standar
+# jadi tidak perlu diinstall terpisah
